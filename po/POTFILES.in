@@ -1,0 +1,6 @@
+data/at.mcsida.Skitter.desktop.in.in
+data/at.mcsida.Skitter.gschema.xml.in
+data/at.mcsida.Skitter.metainfo.xml.in.in
+data/resources/ui/shortcuts.ui
+data/resources/ui/window.ui
+src/application.rs
