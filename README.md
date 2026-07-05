@@ -17,7 +17,7 @@
 
 ## Hack on Skitter
 
-To build the development version of Bustle and hack on the code
+To build the development version of Skitter and hack on the code
 see the [general guide](https://developer.gnome.org/documentation/tutorials/beginners/getting_started.html)
 for building GNOME apps with Flatpak and GNOME Builder.
 

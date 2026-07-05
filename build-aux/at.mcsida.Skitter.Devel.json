@@ -36,6 +36,20 @@
     },
     "modules": [
         {
+            "name": "blueprint-compiler",
+            "buildsystem": "meson",
+            "cleanup": [
+                "*"
+            ],
+            "sources": [
+                {
+                    "type": "git",
+                    "url": "https://gitlab.gnome.org/jwestman/blueprint-compiler",
+                    "tag": "v0.20.4"
+                }
+            ]
+        },
+        {
             "name": "skitter",
             "buildsystem": "meson",
             "run-tests": true,

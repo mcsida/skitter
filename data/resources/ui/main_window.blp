@@ -1,0 +1,62 @@
+using Gtk 4.0;
+using Adw 1;
+using WebKit 6.0;
+
+template $SkitterWindow: Adw.ApplicationWindow {
+  default-width: 800;
+  default-height: 600;
+  title: _("Skitter");
+
+  Box {
+    orientation: vertical;
+
+    Adw.HeaderBar header_bar {
+      title-widget: Entry search_entry {
+        hexpand: true;
+        input-purpose: url;
+        enable-emoji-completion: false;
+        // changed => $handle_search_entry_changed() swapped;
+        activate => $goto() swapped;
+      };
+
+      [start]
+      Adw.TabButton new_tab {
+        clicked => $create_new_tab() swapped;
+        view: tab_view;
+      }
+
+      [end]
+      MenuButton main_menu {
+        icon-name: "open-menu-symbolic";
+        tooltip-text: _("Main Menu");
+        primary: true;
+        menu-model: window_menu;
+      }
+    }
+
+    Box {
+      orientation: vertical;
+
+      Adw.TabBar tab_bar {
+        autohide: false;
+        view: tab_view;
+      }
+
+      Adw.TabView tab_view {}
+    }
+  }
+}
+
+menu window_menu {
+  section {
+    item {
+      label: _('Keyboard Shortcuts');
+      action: 'app.shortcuts';
+    }
+
+    item {
+      label: _('About App');
+      action: 'app.about';
+    }
+  }
+}
