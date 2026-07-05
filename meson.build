@@ -3,8 +3,7 @@ project(
   'rust',
   version: '0.1.0',
   meson_version: '>= 0.59',
-  # FIXME Set the project license
-  # license: 'MIT',
+  license: 'GPL-2.0',
 )
 
 i18n = import('i18n')

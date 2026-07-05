@@ -27,7 +27,11 @@
           with pkgs;
           mkShell {
             buildInputs = [
+              appstream
+              appstream-glib
               desktop-file-utils
+              flatpak
+              flatpak-builder
               gcc
               glib
               gtk4

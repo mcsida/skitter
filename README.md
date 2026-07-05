@@ -6,14 +6,7 @@
 # Skitter
 
 <img src="data/icons/at.mcsida.Skitter.svg" width="128" height="128" />
-<!-- FIXME Set project description -->
-<p>Write a GTK + Rust summary</p>
-
-## Screenshots
-
-<div align="center">
-![screenshot](data/resources/screenshots/screenshot1.png)
-</div>
+<p>Comfy web browser</p>
 
 ## Hack on Skitter
 
@@ -21,12 +14,6 @@ To build the development version of Skitter and hack on the code
 see the [general guide](https://developer.gnome.org/documentation/tutorials/beginners/getting_started.html)
 for building GNOME apps with Flatpak and GNOME Builder.
 
-<!-- FIXME Uncomment once available at Damned Lies -->
-<!-- ## Translations -->
-
-<!-- Helping to translate Skitter or add support to a new language is very -->
-<!-- welcome. You can find everything you need at: -->
-<!-- [l10n.gnome.org/module/skitter/](https://l10n.gnome.org/module/skitter/) -->
 
 ## Code Of Conduct
 
