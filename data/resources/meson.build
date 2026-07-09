@@ -2,7 +2,6 @@
 blueprints = custom_target('blueprints',
   input: files(
     'ui/main_window.blp',
-    'ui/tab_content.blp',
     'ui/shortcuts.blp',
   ),
   output: '.',

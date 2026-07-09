@@ -9,13 +9,13 @@
   <description>
     <p>A web browser using gtk + servo, it utilizes a vertical layout to maximise screenspace.</p>
   </description>
-  <screenshots>
-    <screenshot type="default">
+  <!-- <<screenshots> -->
+    <!-- <screenshot type="default"> -->
       <!-- FIXME Set the project git url and replace the screenshot -->
-      <image>https://gitlab.gnome.org/mcsida/skitter/raw/master/data/resources/screenshots/screenshot1.png</image>
-      <caption>Main window</caption>
-    </screenshot>
-  </screenshots>
+      <!-- <image>https://gitlab.gnome.org/mcsida/skitter/raw/master/data/resources/screenshots/screenshot1.png</image> -->
+      <!-- <caption>Main window</caption> -->
+    <!-- </screenshot> -->
+  <!-- <</screenshots> -->
   <url type="homepage">https://gitlab.gnome.org/mcsida/skitter</url>
   <url type="bugtracker">https://gitlab.gnome.org/mcsida/skitter/issues</url>
   <url type="vcs-browser">https://gitlab.gnome.org/mcsida/skitter</url>

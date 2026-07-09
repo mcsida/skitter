@@ -28,7 +28,7 @@
           mkShell {
             buildInputs = [
               appstream
-              appstream-glib
+              blueprint-compiler
               desktop-file-utils
               flatpak
               flatpak-builder
@@ -37,6 +37,8 @@
               gtk4
               libadwaita
               meson
+              ninja
+              pkg-config
               rust-bin.stable.latest.default
             ];
           };
