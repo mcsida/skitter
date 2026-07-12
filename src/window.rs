@@ -1,5 +1,6 @@
-use gtk::prelude::*;
-use gtk::subclass::prelude::*;
+use adw::prelude::*;
+use adw::subclass::prelude::*;
+
 use gtk::{gio, glib};
 
 use crate::application::Skitter;
@@ -12,15 +13,32 @@ mod imp {
     #[template(resource = "/at/mcsida/Skitter/ui/window.ui")]
     pub struct SkitterWindow {
         #[template_child]
-        pub headerbar: TemplateChild<gtk::HeaderBar>,
+        pub header_bar: TemplateChild<adw::HeaderBar>,
+        #[template_child]
+        pub new_tab: TemplateChild<adw::TabButton>,
+        #[template_child]
+        pub search_entry: TemplateChild<gtk::Entry>,
+        #[template_child]
+        pub main_menu: TemplateChild<gtk::MenuButton>,
+        #[template_child]
+        pub tab_bar: TemplateChild<adw::TabBar>,
+        #[template_child]
+        pub tab_view: TemplateChild<adw::TabView>,
         pub settings: gio::Settings,
+
     }
 
     impl Default for SkitterWindow {
         fn default() -> Self {
             Self {
-                headerbar: TemplateChild::default(),
+                header_bar: TemplateChild::default(),
+                new_tab: TemplateChild::default(),
+                search_entry: TemplateChild::default(),
+                main_menu: TemplateChild::default(),
+                tab_bar: TemplateChild::default(),
+                tab_view: TemplateChild::default(),
                 settings: gio::Settings::new(*APP_ID),
+
             }
         }
     }
@@ -29,7 +47,7 @@ mod imp {
     impl ObjectSubclass for SkitterWindow {
         const NAME: &'static str = "SkitterWindow";
         type Type = super::SkitterWindow;
-        type ParentType = gtk::ApplicationWindow;
+        type ParentType = adw::ApplicationWindow;
 
         fn class_init(klass: &mut Self::Class) {
             klass.bind_template();
@@ -69,11 +87,12 @@ mod imp {
     }
 
     impl ApplicationWindowImpl for SkitterWindow {}
+    impl AdwApplicationWindowImpl for SkitterWindow {}
 }
 
 glib::wrapper! {
     pub struct SkitterWindow(ObjectSubclass<imp::SkitterWindow>)
-        @extends gtk::Widget, gtk::Window, gtk::ApplicationWindow,
+        @extends gtk::Widget, gtk::Window, gtk::ApplicationWindow, adw::ApplicationWindow,
         @implements gio::ActionMap, gio::ActionGroup,
                     gtk::Root, gtk::Native, gtk::ShortcutManager,
                     gtk::Accessible, gtk::Buildable, gtk::ConstraintTarget;

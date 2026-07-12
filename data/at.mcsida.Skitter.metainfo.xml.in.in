@@ -6,6 +6,10 @@
   <project_license>GPL-3.0-only</project_license>
   <name>Skitter</name>
   <summary>Comfy web browser</summary>
+  <categories>
+    <category>Network</category>
+    <category>WebBrowser</category>
+  </categories>
   <description>
     <p>A web browser using gtk + servo, it utilizes a vertical layout to maximise screenspace.</p>
   </description>

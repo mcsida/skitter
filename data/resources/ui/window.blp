@@ -15,12 +15,10 @@ template $SkitterWindow: Adw.ApplicationWindow {
         input-purpose: url;
         enable-emoji-completion: false;
         // changed => $handle_search_entry_changed() swapped;
-        activate => $goto() swapped;
       };
 
       [start]
       Adw.TabButton new_tab {
-        clicked => $create_new_tab() swapped;
         view: tab_view;
       }
 

@@ -2,7 +2,7 @@
   description = "Skitter development flake";
 
   inputs = {
-    nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
+    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.05";
     flake-utils.url = "github:numtide/flake-utils";
     rust-overlay.url = "github:oxalica/rust-overlay";
   };
@@ -34,6 +34,7 @@
               flatpak-builder
               gcc
               glib
+              gnome-builder
               gtk4
               libadwaita
               meson

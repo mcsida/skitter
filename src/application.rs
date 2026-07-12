@@ -1,8 +1,9 @@
 use gettextrs::gettext;
 use tracing::{debug, info};
 
-use gtk::prelude::*;
-use gtk::subclass::prelude::*;
+use adw::prelude::*;
+use adw::subclass::prelude::*;
+
 use gtk::{gdk, gio, glib};
 
 use crate::config::{APP_ID, PKGDATADIR, PROFILE, VERSION};
@@ -22,7 +23,7 @@ mod imp {
     impl ObjectSubclass for Skitter {
         const NAME: &'static str = "Skitter";
         type Type = super::Skitter;
-        type ParentType = gtk::Application;
+        type ParentType = adw::Application;
     }
 
     impl ObjectImpl for Skitter {}
@@ -62,11 +63,12 @@ mod imp {
     }
 
     impl GtkApplicationImpl for Skitter {}
+    impl AdwApplicationImpl for Skitter {}
 }
 
 glib::wrapper! {
     pub struct Skitter(ObjectSubclass<imp::Skitter>)
-        @extends gio::Application, gtk::Application,
+        @extends gio::Application, gtk::Application, adw::Application,
         @implements gio::ActionMap, gio::ActionGroup;
 }
 
